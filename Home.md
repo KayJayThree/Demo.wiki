@@ -1,7 +1,7 @@
 This is a DEMO I am using to test image to OCR text and html in Visual Studio. The original master folder is NOCR win OCR LiBrary" and i am Currently using the project called Demo which is a copy of the subfolder 'Example.C#'.
 
 The original readme is here:
-
+___
 Ocr.NET 4.7, Copyright (c) 2013-2016 WINSOFT
 
 Optical character recognition component for .NET
@@ -37,4 +37,4 @@ INCLUDING, WITHOUT LIMITATION, THE WARRANTIES OF MERCHANTABILITY
 AND OF FITNESS FOR ANY PURPOSE. WINSOFT ASSUMES NO LIABILITY
 FOR DAMAGES, DIRECT OR CONSEQUENTIAL, WHICH MAY RESULT
 FROM THE USE OF SOFTWARE.
-https://github.com/KayJayThree/Demo/wiki/_new#
+___
